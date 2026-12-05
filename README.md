@@ -1,6 +1,6 @@
 # Cadence
 
-Proprietary scheduling library for .NET 8+.
+Proprietary scheduling library for .NET 10+.
 
 | Package | Purpose | Dependencies |
 |---|---|---|
