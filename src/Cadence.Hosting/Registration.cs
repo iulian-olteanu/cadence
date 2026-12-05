@@ -1,4 +1,5 @@
 using Cadence.Hosting.Abstractions;
+using Cadence.Hosting.Enums;
 using Cadence.Hosting.Models;
 using Cadence.Schedules;
 using Cadence.Schedules.Abstractions;
